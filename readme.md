@@ -1,6 +1,6 @@
 <div align="center">
 
-# Sushi Restaurant 🍣 Landing Page 📃
+# Priyu Restaurant 🍣 Landing Page 📃
 
 </div>
 
@@ -15,7 +15,7 @@
 
 ### 🧠 What is it
 
-**Sushi Restaurant** is a fully responsive landing page designed for modern sushi restaurants.  
+**Priyu Restaurant** is a fully responsive landing page designed for modern sushi restaurants.  
 It combines elegant aesthetics with interactive functionality and smooth entrance animations powered by **ScrollReveal.js**.
 
 ---
